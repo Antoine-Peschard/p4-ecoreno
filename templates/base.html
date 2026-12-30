@@ -51,6 +51,12 @@
         border-radius: 16px;
         padding: 20px;
       }
+      main{
+        margin-top: 24px;
+      }
+      .title {
+        color: var (--text);
+      } 
       form { display: grid; gap: 12px; }
       label { font-weight: 600; }
       input, select, textarea, button {
@@ -67,16 +73,7 @@
         cursor: pointer;
       }
       button:hover { background: var(--accent-dark); }
-      .demande-list { display: grid; gap: 12px; }
-      .demande-item {
-        border: 1px solid var(--border);
-        border-radius: 12px;
-        padding: 12px;
-        background: #fbfdfb;
-        overflow-wrap: anywhere;
-      }
       #status-filter { margin: 8px 0 16px; }
-      .demande-item select { margin-top: 8px; }
       .delete-button { margin-top: 8px; background: #9b1c1c; }
       .delete-button:hover { background: #7a1515; }
       input:focus-visible,
