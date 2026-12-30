@@ -4,6 +4,28 @@
 
 {% block content %}
 <h1>Demandes de rénovation</h1>
+<p><a href="#">Nouvelle demande</a></p>
+<form method="get">
+  <label for="statut">Statut</label>
+  <select id="statut" name="statut">
+    <option value="">Tous</option>
+    <option value="">Reçue</option>
+    <option value="">En Qualification</option>
+    <option value="">Devis Envoyé</option>
+    <option value="">Planifiée</option>
+    <option value="">Terminée</option>    
+  </select>
+  <label for="statut">Type</label>
+  <select id="statut" name="statut">
+    <option value="">Tous</option>
+    <option value="">ISOLATION</option>
+    <option value="">CHAUFFAGE</option>
+    <option value="">VENTILATION</option>
+    <option value="">MENUISERIES</option>
+    <option value="">AUTRE</option>    
+  </select>
+  <button type="submit">Filtrer</button>
+</form>
 <div class="table-wrapper" tabindex="0" role="region" aria-label="Tableau des Demandes">
   <table>
     <caption>Liste des demandes</caption>
@@ -20,15 +42,15 @@
       <tr>
         <td>DEM-001</td>
         <td>Arthur Mardoc</td>
-        <td>Test</td>
-        <td>En Cours</td>
+        <td>ISOLATION</td>
+        <td>En Qualification</td>
         <td>Antoine Peschard</td>
       </tr>
       <tr>
         <td>DEM-002</td>
         <td>Test Deux</td>
-        <td>Test</td>
-        <td>En Cours</td>
+        <td>CHAUFFAGE</td>
+        <td>En Qualification</td>
         <td>Antoine Peschard</td>
       </tr>
     </tbody>
