@@ -51,11 +51,9 @@
         border-radius: 16px;
         padding: 20px;
       }
-      main{
-        margin-top: 24px;
-      }
       .title {
-        color: var (--text);
+        color: var(--text);
+        main { margin-top: 24px; }
       } 
       form { display: grid; gap: 12px; }
       label { font-weight: 600; }
@@ -79,7 +77,8 @@
       input:focus-visible,
       select:focus-visible,
       textarea:focus-visible,
-      button:focus-visible {
+      button:focus-visible,
+      a:focus-visible {
         outline: 3px solid var(--text);
         outline-offset: 2px;
       }
