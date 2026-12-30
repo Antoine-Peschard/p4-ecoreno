@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}{% endblock %} - EcoRéno</title>
+  <style>
+      :root {
+        color-scheme: light;
+        --bg: #f4f8f5;
+        --panel: #ffffff;
+        --text: #163126;
+        --muted: #5f7a6d;
+        --accent: #2f7d5b;
+        --accent-dark: #215c43;
+        --border: #dbe8e0;
+        --input-border: #6f8f80;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+      }
+      .page {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 24px;
+      }
+      .header {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 24px;
+        box-shadow: 0 8px 24px rgba(22,49,38,0.06);
+      }
+      .title { font-size: 2rem; font-weight: bold; margin: 0 0 8px; }
+      .card h2 { font-size: 1.5rem; }
+      .demande-item h3 { font-size: 1.17rem; }
+      p { margin: 0; color: var(--muted); }
+      .grid {
+        display: grid;
+        gap: 24px;
+        grid-template-columns: 1.1fr 0.9fr;
+        margin-top: 24px;
+      }
+      .card {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 20px;
+      }
+      .title {
+        color: var(--text);
+      } 
+      main { margin-top: 24px; }
+      form { display: grid; gap: 12px; }
+      label { font-weight: 600; }
+      input, select, textarea, button {
+        width: 100%;
+        font: inherit;
+        padding: 10px 12px;
+        border-radius: 10px;
+        border: 1px solid var(--input-border);
+      }
+      button {
+        background: var(--accent);
+        color: white;
+        border: none;
+        cursor: pointer;
+      }
+      button:hover { background: var(--accent-dark); }
+      #status-filter { margin: 8px 0 16px; }
+      .delete-button { margin-top: 8px; background: #9b1c1c; }
+      .delete-button:hover { background: #7a1515; }
+      input:focus-visible,
+      select:focus-visible,
+      textarea:focus-visible,
+      button:focus-visible,
+      a:focus-visible,
+      .table-wrapper:focus-visible {
+        outline: 3px solid var(--text);
+        outline-offset: 2px;
+      }
+      .muted { color: var(--muted); font-size: 0.95rem; }
+      @media (max-width: 760px) {
+        .grid { grid-template-columns: 1fr; }
+        .page { padding: 16px; }
+      }
+    .skip-link { position: absolute; left: -999px; }
+    .skip-link:focus { left: 16px; top: 16px; background: white; padding: 8px; }
+    .table-wrapper { overflow-x: auto; background: var(--panel); border-radius: 16px; padding: 16px; }
+    table { width: 100%; border-collapse: collapse; }
+    caption { text-align: left; font-weight: 600; margin-bottom: 12px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+    a { color: var(--accent-dark); }
+    .button-link { display: inline-block; margin: 16px 0; padding: 10px 16px; border-radius: 10px; background: var(--accent); color: white; text-decoration: none; }
+    .filters { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); align-items: end; margin-bottom: 24px; }
+    .filters label { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#content">Aller au contenu</a>
+  <div class="page">
+    <header class="header">
+      <p class="title">EcoRéno</p>
+      <nav aria-label="Navigation principale">
+        <a href="/">Demandes</a>
+      </nav>
+    </header>
+    <main id="content">
+      {% block content %}{% endblock %}
+    </main>
+  </div>
+</body>
+</html>

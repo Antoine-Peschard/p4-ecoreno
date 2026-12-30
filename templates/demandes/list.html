@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block title %}Liste des demandes{% endblock %}
+
+{% block content %}
+<h1>Demandes de rénovation</h1>
+<p><a class="button-link" href="#">Nouvelle demande</a></p>
+<form class="filters" method="get">
+  <div>
+    <label for="statut">Statut</label>
+    <select id="statut" name="statut">
+      <option value="">Tous</option>
+      <option value="RECUE">Reçue</option>
+      <option value="EN_QUALIFICATION">En qualification</option>
+      <option value="DEVIS_ENVOYE">Devis envoyé</option>
+      <option value="PLANIFIEE">Planifiée</option>
+      <option value="REFUSEE">Refusée</option>
+      <option value="TERMINEE">Terminée</option>
+    </select>
+  </div>
+  <div>
+    <label for="type">Type</label>
+    <select id="type" name="type">
+      <option value="">Tous</option>
+      <option value="ISOLATION">Isolation</option>
+      <option value="CHAUFFAGE">Chauffage</option>
+      <option value="VENTILATION">Ventilation</option>
+      <option value="MENUISERIES">Menuiseries</option>
+      <option value="AUTRE">Autre</option>
+    </select>
+  </div>
+  <button type="submit">Filtrer</button>
+</form>
+<div class="table-wrapper" tabindex="0" role="region" aria-label="Tableau des Demandes">
+  <table>
+    <caption>Liste des demandes</caption>
+    <thead>
+      <tr>
+        <th scope="col">Référence</th>
+        <th scope="col">Client</th>
+        <th scope="col">Type</th>
+        <th scope="col">Statut</th>
+        <th scope="col">Responsable</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>DEM-001</td>
+        <td>Arthur Mardoc</td>
+        <td>Isolation</td>
+        <td>En qualification</td>
+        <td>Antoine Peschard</td>
+      </tr>
+      <tr>
+        <td>DEM-002</td>
+        <td>Test Deux</td>
+        <td>Chauffage</td>
+        <td>En qualification</td>
+        <td>Antoine Peschard</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+{% endblock %}
