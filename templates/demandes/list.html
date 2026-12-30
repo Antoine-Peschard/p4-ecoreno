@@ -4,28 +4,34 @@
 
 {% block content %}
 <h1>Demandes de rénovation</h1>
-<table>
-  <caption>Liste des demandes</caption>
-  <thead>
-    <tr>
-      <th scope="col">Référence</th>
-      <th scope="col">Client</th>
-      <th scope="col">Type</th>
-      <th scope="col">Statut</th>
-      <th scope="col">Responsable</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>DEM-001</td>
-      <td>Arthur Mardoc</td>
-      <td>Test</td>
-      <td>En Cours</td>
-      <td>Antoine Peschard</td>
-    </tr>
-    <tr>
-      <td>DEM-002</td>
-    </tr>
-  </tbody>
-</table>
+<div class="table-wrapper" tabindex="0" role="region" aria-label="Tableau des Demandes">
+  <table>
+    <caption>Liste des demandes</caption>
+    <thead>
+      <tr>
+        <th scope="col">Référence</th>
+        <th scope="col">Client</th>
+        <th scope="col">Type</th>
+        <th scope="col">Statut</th>
+        <th scope="col">Responsable</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>DEM-001</td>
+        <td>Arthur Mardoc</td>
+        <td>Test</td>
+        <td>En Cours</td>
+        <td>Antoine Peschard</td>
+      </tr>
+      <tr>
+        <td>DEM-002</td>
+        <td>Test Deux</td>
+        <td>Test</td>
+        <td>En Cours</td>
+        <td>Antoine Peschard</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 {% endblock %}
