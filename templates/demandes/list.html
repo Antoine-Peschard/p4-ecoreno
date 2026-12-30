@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}{% endblock %} - EcoRéno</title>
+  <style>
+    /* paste the CSS from your exercise here */
+    .skip-link { position: absolute; left: -999px; }
+    .skip-link:focus { left: 16px; top: 16px; background: white; padding: 8px; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#content">Aller au contenu</a>
+  <div class="page">
+    <header class="header">
+      <p class="title">EcoRéno</p>
+      <nav aria-label="Navigation principale">
+        <a href="/">Demandes</a>
+      </nav>
+    </header>
+    <main id="content">
+      {% block content %}{% endblock %}
+    </main>
+  </div>
+</body>
+</html>
